@@ -1,0 +1,14 @@
+{
+  "name": "agent-toolkit-case-study",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-data.mjs",
+    "research": "node scripts/research-agent.mjs",
+    "serve": "npx serve . -l 4173"
+  },
+  "dependencies": {
+    "openai": "^4.104.0"
+  }
+}
